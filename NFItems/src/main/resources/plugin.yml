@@ -1,0 +1,14 @@
+name: NFItems
+version: '${project.version}'
+main: dev.nfitems.NfItemsPlugin
+api-version: '1.21'
+description: Custom items - Sequence and Frigid
+commands:
+  nfitems:
+    description: Give NF custom items
+    usage: /nfitems give <player|selector> <Sequence|Frigid>
+    permission: nfitems.give
+permissions:
+  nfitems.give:
+    description: Allows giving NF custom items
+    default: op
